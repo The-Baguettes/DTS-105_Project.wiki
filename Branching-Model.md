@@ -174,8 +174,8 @@ Backward merges must not introduce unrelated changes.
 Examples:
 ```text
 dev/finn
-issue/142-null-pointer
-testing/142-null-pointer
+issue/2
+testing/2
 ```
 
 ---
